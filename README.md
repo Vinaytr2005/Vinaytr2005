@@ -88,21 +88,37 @@ For my projects and development work, explore my [GitHub repositories](https://g
 
 ---
 
+
 ## 🚀 Featured Work
 
 ### 🛒 E-Commerce Sales & Customer Analytics
-
-An end-to-end analytics project focused on understanding sales performance, customer behaviour, revenue trends and business insights.
-
 **Technologies:** SQL Server, Power BI
 
-### 💻 Learning & Problem Solving
+- Developed an end-to-end data analytics and business intelligence solution covering approximately 2K customers and 4K orders.
+- Performed SQL-based data extraction, transformation, aggregation and validation to identify sales trends, customer behaviour, product performance and business KPIs.
+- Built an interactive Power BI dashboard featuring Average Order Value, revenue trends, top-10 products, category performance, city-level sales and customer segmentation.
 
-A dedicated space for exploring programming concepts, practising coding, strengthening DSA fundamentals and improving problem-solving skills.
+---
 
-**Main Focus:** Python, Java, SQL, Data Structures & Algorithms
+### 💳 Digital Payment Fraud Detection
+**Technologies:** Python, Pandas, NumPy, SQL, Machine Learning
 
-[Explore My Repositories](https://github.com/Vinaytr2005?tab=repositories)
+- Processed and analyzed 6.36M+ transaction records for behavioral, risk and predictive analysis.
+- Performed data preprocessing, feature engineering, data validation and class-imbalance handling to identify abnormal transaction patterns.
+- Achieved 98.09% ROC-AUC through validation-based threshold optimization.
+
+---
+
+### 🎬 Movie Box Office Prediction
+**Technologies:** Python, Pandas, XGBoost, Machine Learning
+
+- Processed 3,895 movie records, handling missing values, currency conversion, date parsing and data cleaning.
+- Engineered 15 pre-release features and developed an optimized XGBoost regression model using RandomizedSearchCV.
+- Achieved R² = 0.51, with 5.04 Cr MAE and 13.56 Cr RMSE, demonstrating predictive analytics and forecasting capabilities.
+
+
+[View Repositories](https://github.com/Vinaytr2005?tab=repositories)
+
 
 ---
 
