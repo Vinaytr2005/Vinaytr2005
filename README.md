@@ -160,10 +160,39 @@ A dedicated space for exploring programming concepts, practising coding, strengt
 <a href="https://github.com/Vinaytr2005">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+<a href="https://x.com/Vinaytr02">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+</a>
+<a href="https://www.instagram.com/vinaytr02/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://www.reddit.com/u/vinaytr02/s/4Makt5z6jt">
+<img src="https://img.shields.io/badge/Reddit-Connect-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
+</a>
 
-<br/><br/>
+</div>
 
 ---
+
+## 🌓 Beyond the Main Profile
+
+<div align="center">
+
+### ⚔️ SHADOW LAB
+
+*Experiments. Exploration. Unfiltered Creativity.*
+
+A separate space for experimenting with ideas, exploring new technologies, practising coding and building projects beyond my main development journey.
+
+<a href="https://github.com/Berserk-Black-Swordsman">
+<img src="https://img.shields.io/badge/Explore-Shadow_Lab-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shadow Lab GitHub"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
 
 ### ⚡ "Great things are built through curiosity, consistency and the courage to keep learning."
 
@@ -172,3 +201,4 @@ A dedicated space for exploring programming concepts, practising coding, strengt
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C4A6E,50:172554,100:080D18&height=110&section=footer" width="100%" alt="Blue footer"/>
 
 </div>
+
