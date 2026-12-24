@@ -19,11 +19,10 @@
 
 ```yaml
 identity: Vinay TR
-mindset: Never stop learning
+mindset: THE ONLY LIMIT IS YOU!
 
 interests:
   - Data Science & Analytics
-  - Software Development
   - Machine Learning
   - Data Engineering
   - Problem Solving
@@ -31,7 +30,7 @@ interests:
 
 currently_exploring:
   - Python & Advanced SQL
-  - Data Structures & Algorithms
+  - Data Engineering
   - Machine Learning
   - Generative AI & Deep Learning
   - Business Intelligence
