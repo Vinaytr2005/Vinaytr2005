@@ -162,7 +162,7 @@ For my projects and development work, explore my [GitHub repositories](https://g
 ### 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://www.hackerrank.com/">
+  <a href="https://www.hackerrank.com/profile/trvinay2">
     <img src="https://img.shields.io/badge/HackerRank-5%20Star%20SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank 5 Star SQL">
   </a>
   <a href="https://www.hackerearth.com/@trvinay2">
