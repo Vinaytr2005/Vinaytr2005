@@ -126,26 +126,6 @@ philosophy: "Learn, build, evolve, repeat."
 <br/>
 
 
-
-
-
-### 💻 Top 3 Programming Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,html&theme=dark" alt="Python, Java and HTML" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Python-Expertise-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-Programming-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML-Web- E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-</div>
-
-
-
-
 <br/>
 
 ### 🔥 GitHub Streak
