@@ -127,9 +127,7 @@ philosophy: "Learn, build, evolve, repeat."
 
 ### 💻 Programming Languages
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vinaytr2005&theme=github_dark" width="49%" alt="Languages by Repository"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vinaytr2005&theme=github_dark" width="49%" alt="Languages by Commits"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=donut&theme=github_dark&hide_border=true&langs_count=6" width="400" alt="Top Programming Languages"/>
 
 <br/>
 
