@@ -202,7 +202,6 @@ For my projects and development work, explore my [GitHub repositories](https://g
 </a>
 
 </div>
----
 
 <div align="center">
 
