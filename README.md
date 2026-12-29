@@ -162,14 +162,14 @@ For my projects and development work, explore my [GitHub repositories](https://g
 ### 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://www.hackerrank.com/">\
-    <img src="https://img.shields.io/badge/HackerRank-5%20Star%20SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank 5 Star SQL"/>
+  <a href="https://www.hackerrank.com/">
+    <img src="https://img.shields.io/badge/HackerRank-5%20Star%20SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank 5 Star SQL">
   </a>
-  <a href="https://www.hackerearth.com/@trvinay2">\
-    <img src="https://img.shields.io/badge/HackerEarth-Profile-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth"/>
+  <a href="https://www.hackerearth.com/@trvinay2">
+    <img src="https://img.shields.io/badge/HackerEarth-Profile-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth">
   </a>
   <a href="https://github.com/Vinaytr2005">
-    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
