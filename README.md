@@ -197,25 +197,6 @@ For my projects and development work, explore my [GitHub repositories](https://g
 </a>
 
 </div>
-
----
-
-## 🌓 Beyond the Main Profile
-
-<div align="center">
-
-### ⚔️ SHADOW LAB
-
-*Experiments. Exploration. Unfiltered Creativity.*
-
-A separate space for experimenting with ideas, exploring new technologies, practising coding and building projects beyond my main development journey.
-
-<a href="https://github.com/Berserk-Black-Swordsman">
-<img src="https://img.shields.io/badge/Explore-Shadow_Lab-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shadow Lab GitHub"/>
-</a>
-
-</div>
-
 ---
 
 <div align="center">
