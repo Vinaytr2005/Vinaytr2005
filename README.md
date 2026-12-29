@@ -183,22 +183,22 @@ For my projects and development work, explore my [GitHub repositories](https://g
 **One journey. Continuous learning. Endless possibilities.**
 
 <a href="https://linkedin.com/in/vinay-tr-computer-datascience-engineering">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="mailto:trvinay2@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 <a href="https://github.com/Vinaytr2005">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 <a href="https://x.com/Vinaytr02">
-<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
 </a>
-<a href="https://www.instagram.com/vinaytr02/">\
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<a href="https://www.instagram.com/vinaytr02/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
-<a href="https://www.reddit.com/u/vinaytr02/s/4Makt5z6jt">\
-<img src="https://img.shields.io/badge/Reddit-Connect-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
+<a href="https://www.reddit.com/u/vinaytr02/s/4Makt5z6jt">
+<img src="https://img.shields.io/badge/Reddit-Connect-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit">
 </a>
 
 </div>
