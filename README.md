@@ -119,21 +119,23 @@ philosophy: "Learn, build, evolve, repeat."
 
 <div align="center">
 
-### 📈 Overall Statistics
+### 📈 Profile Overview
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vinaytr2005&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0" width="85%" alt="GitHub Overall Statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vinaytr2005&theme=github_dark" width="100%" alt="Profile Details"/>
 
-<br/><br/>
+<br/>
 
-### 💻 Most Used Languages
+### 💻 Programming Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" width="85%" alt="Most Used Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vinaytr2005&theme=github_dark" width="49%" alt="Languages by Repository"/>
 
-<br/><br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vinaytr2005&theme=github_dark" width="49%" alt="Languages by Commits"/>
 
-### 🔥 Contribution Streak
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=Vinaytr2005&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" width="85%" alt="GitHub Contribution Streak"/>
+### 🔥 GitHub Streak
+
+<img src="https://streak-stats.demolab.com?user=Vinaytr2005&theme=github-dark-blue&hide_border=true" width="85%" alt="GitHub Streak"/>
 
 </div>
 
