@@ -115,22 +115,6 @@ philosophy: "Learn, build, evolve, repeat."
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Vinaytr2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0" alt="GitHub Stats"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Vinaytr2005&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" alt="GitHub Streak"/>
-
-</div>
-
----
-
 ## 🐍 Contribution Journey
 
 <div align="center">
