@@ -126,11 +126,12 @@ philosophy: "Learn, build, evolve, repeat."
 <br/>
 
 
-### 💻 Programming Languages
+
+### 💻 Top 3 Programming Languages
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vinaytr2005&theme=github_dark" width="450" alt="Programming Languages Chart"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=compact&langs_count=3&theme=github_dark&hide_border=true&card_width=400" width="400" alt="Top 3 Programming Languages"/>
 
 </div>
 
