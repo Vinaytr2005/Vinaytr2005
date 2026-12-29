@@ -127,13 +127,15 @@ philosophy: "Learn, build, evolve, repeat."
 
 
 
+
 ### 💻 Top 3 Programming Languages
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=compact&langs_count=3&theme=github_dark&hide_border=true&card_width=400" width="400" alt="Top 3 Programming Languages"/>
+![Top 3 Programming Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaytr2005&layout=compact&langs_count=3&theme=github_dark&hide_border=true)
 
 </div>
+
 
 
 <br/>
