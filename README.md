@@ -133,9 +133,6 @@ For my projects and development work, explore my [GitHub repositories](https://g
 
 <br/>
 
-### 🔥 GitHub Streak
-
-<img src="https://streak-stats.demolab.com?user=Vinaytr2005&theme=github-dark-blue&hide_border=true" width="85%" alt="GitHub Streak"/>
 
 </div>
 
